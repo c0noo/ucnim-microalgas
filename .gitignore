@@ -11,3 +11,5 @@ __pycache__/
 !resultados/
 !resultados/tablas/
 !resultados/tablas/*.xlsx
+!resultados/figuras/
+!resultados/figuras/*.png

@@ -1,0 +1,230 @@
+Ciclo_ID,Localidad,registros,OD_total,OD_validos,termina_en_descarte,duracion_dias
+Laboratorio__BIDON 1_C01,Laboratorio,6,6,3,True,7.103506944444445
+Laboratorio__BIDON 1_C02,Laboratorio,2,2,2,False,1.179363425925926
+Laboratorio__BIDON 2_C01,Laboratorio,6,6,3,True,7.1034953703703705
+Laboratorio__BIDON 2_C02,Laboratorio,2,2,2,False,1.1779050925925927
+Laboratorio__BIDON 3_C01,Laboratorio,2,2,1,True,3.2416087962962963
+Laboratorio__BIDON 3_C02,Laboratorio,4,4,2,True,2.8611342592592592
+Laboratorio__BIDON 3_C03,Laboratorio,2,2,2,False,1.1774421296296296
+Laboratorio__BIDON 4_C01,Laboratorio,2,2,1,True,3.250185185185185
+Laboratorio__BIDON 4_C02,Laboratorio,4,4,2,True,2.852939814814815
+Laboratorio__BIDON 4_C03,Laboratorio,2,2,1,True,1.1768055555555557
+Laboratorio__BIDON 5_C01,Laboratorio,5,5,4,True,12.178032407407407
+Laboratorio__BIDON 6_C01,Laboratorio,2,2,1,True,3.250486111111111
+Laboratorio__BIDON 6_C02,Laboratorio,3,3,3,False,1.815914351851852
+Laboratorio__TOTEM 1_C01,Laboratorio,4,4,3,True,3.109722222222222
+Laboratorio__TOTEM 1_C02,Laboratorio,8,8,7,True,17.060416666666665
+Laboratorio__TOTEM 1_C03,Laboratorio,5,5,4,True,7.088888888888889
+Laboratorio__TOTEM 1_C04,Laboratorio,4,4,3,True,3.709386574074074
+Laboratorio__TOTEM 1_C05,Laboratorio,4,4,3,True,4.225138888888889
+Laboratorio__TOTEM 1_C06,Laboratorio,6,6,6,False,9.068055555555556
+Laboratorio__TOTEM 2_C01,Laboratorio,4,4,3,True,3.111111111111111
+Laboratorio__TOTEM 2_C02,Laboratorio,8,8,7,True,17.042361111111113
+Laboratorio__TOTEM 2_C03,Laboratorio,5,5,4,True,7.088888888888889
+Laboratorio__TOTEM 2_C04,Laboratorio,4,4,3,True,3.7098495370370372
+Laboratorio__TOTEM 2_C05,Laboratorio,4,4,3,True,4.226342592592593
+Laboratorio__TOTEM 2_C06,Laboratorio,6,6,6,False,9.065972222222221
+Laboratorio__TOTEM 3_C01,Laboratorio,4,4,3,True,3.1145833333333335
+Laboratorio__TOTEM 3_C02,Laboratorio,8,8,7,True,17.039583333333333
+Laboratorio__TOTEM 3_C03,Laboratorio,5,5,4,True,7.088888888888889
+Laboratorio__TOTEM 3_C04,Laboratorio,4,4,3,True,3.7096180555555556
+Laboratorio__TOTEM 3_C05,Laboratorio,4,4,3,True,4.226180555555556
+Laboratorio__TOTEM 3_C06,Laboratorio,6,6,6,False,9.065972222222221
+Laboratorio__TOTEM 4_C01,Laboratorio,5,3,2,True,6.199108796296296
+Laboratorio__TOTEM 4_C02,Laboratorio,4,3,2,True,14.972835648148148
+Laboratorio__TOTEM 4_C03,Laboratorio,6,4,3,True,8.037858796296296
+Laboratorio__TOTEM 4_C04,Laboratorio,5,4,3,True,3.9428819444444443
+Laboratorio__TOTEM 4_C05,Laboratorio,4,4,3,True,4.009722222222222
+Laboratorio__TOTEM 4_C06,Laboratorio,5,5,4,True,4.044340277777778
+Laboratorio__TOTEM 4_C07,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 4_C08,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 4_C09,Laboratorio,3,2,1,True,2.874675925925926
+Laboratorio__TOTEM 5_C01,Laboratorio,5,3,2,True,6.195949074074074
+Laboratorio__TOTEM 5_C02,Laboratorio,4,3,2,True,14.97037037037037
+Laboratorio__TOTEM 5_C03,Laboratorio,7,3,2,True,8.037743055555556
+Laboratorio__TOTEM 5_C04,Laboratorio,5,4,3,True,3.910486111111111
+Laboratorio__TOTEM 5_C05,Laboratorio,9,8,7,True,11.080023148148149
+Laboratorio__TOTEM 5_C06,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 5_C07,Laboratorio,3,2,1,True,2.8748958333333334
+Laboratorio__TOTEM 6_C01,Laboratorio,7,5,4,True,7.958333333333333
+Laboratorio__TOTEM 6_C02,Laboratorio,2,1,0,True,6.001574074074074
+Laboratorio__TOTEM 6_C03,Laboratorio,6,3,2,True,7.986944444444444
+Laboratorio__TOTEM 6_C04,Laboratorio,5,4,3,True,3.9090277777777778
+Laboratorio__TOTEM 6_C05,Laboratorio,4,4,3,True,4.015162037037037
+Laboratorio__TOTEM 6_C06,Laboratorio,5,4,3,True,4.042013888888889
+Laboratorio__TOTEM 6_C07,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 6_C08,Laboratorio,3,2,1,True,2.8748958333333334
+Laboratorio__TOTEM 7_C01,Laboratorio,5,3,2,True,6.1903125
+Laboratorio__TOTEM 7_C02,Laboratorio,4,3,2,True,14.965543981481481
+Laboratorio__TOTEM 7_C03,Laboratorio,6,3,2,True,7.9874074074074075
+Laboratorio__TOTEM 7_C04,Laboratorio,5,4,3,True,3.908333333333333
+Laboratorio__TOTEM 7_C05,Laboratorio,9,8,7,True,11.079583333333334
+Laboratorio__TOTEM 7_C06,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 7_C07,Laboratorio,3,2,1,True,2.874837962962963
+Laboratorio__TOTEM 8_C01,Laboratorio,5,3,2,True,6.188159722222222
+Laboratorio__TOTEM 8_C02,Laboratorio,4,3,2,True,14.963252314814815
+Laboratorio__TOTEM 8_C03,Laboratorio,6,3,2,True,7.988530092592592
+Laboratorio__TOTEM 8_C04,Laboratorio,5,4,3,True,3.907638888888889
+Laboratorio__TOTEM 8_C05,Laboratorio,4,4,3,True,4.016782407407407
+Laboratorio__TOTEM 8_C06,Laboratorio,6,4,3,True,3.0412731481481483
+Laboratorio__TOTEM 8_C07,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 8_C08,Laboratorio,3,2,1,True,2.8744675925925924
+Laboratorio__TOTEM 9_C01,Laboratorio,5,3,2,True,6.185208333333334
+Laboratorio__TOTEM 9_C02,Laboratorio,1,1,0,True,0.0
+Laboratorio__TOTEM 9_C03,Laboratorio,1,1,0,True,0.0
+Laboratorio__TOTEM 9_C04,Laboratorio,2,1,0,True,6.0004282407407405
+Laboratorio__TOTEM 9_C05,Laboratorio,6,3,2,True,7.988946759259259
+Laboratorio__TOTEM 9_C06,Laboratorio,5,4,3,True,3.90625
+Laboratorio__TOTEM 9_C07,Laboratorio,3,3,2,True,2.0516319444444444
+Laboratorio__TOTEM 9_C08,Laboratorio,6,5,4,True,7.061701388888889
+Laboratorio__TOTEM 9_C09,Laboratorio,1,0,0,True,0.0
+Laboratorio__TOTEM 9_C10,Laboratorio,3,2,1,True,2.874525462962963
+Planta__BIM-01_C01,Planta,2,2,1,True,1.0305787037037037
+Planta__BIM-01_C02,Planta,4,4,3,True,5.077106481481482
+Planta__BIM-01_C03,Planta,7,7,6,True,14.984421296296297
+Planta__BIM-01_C04,Planta,6,6,5,True,16.960185185185185
+Planta__BIM-01_C05,Planta,4,4,3,True,4.972337962962963
+Planta__BIM-01_C06,Planta,6,6,5,True,7.034386574074074
+Planta__BIM-01_C07,Planta,1,1,1,False,0.0
+Planta__BIM-02_C01,Planta,8,8,7,True,16.00587962962963
+Planta__BIM-02_C02,Planta,1,1,0,True,0.0
+Planta__BIM-02_C03,Planta,1,1,0,True,0.0
+Planta__BIM-02_C04,Planta,9,8,7,True,9.938263888888889
+Planta__BIM-02_C05,Planta,2,2,1,True,3.017615740740741
+Planta__BIM-02_C06,Planta,7,7,6,True,8.990972222222222
+Planta__BIM-02_C07,Planta,1,1,0,True,0.0
+Planta__BIM-02_C08,Planta,2,2,1,True,0.9777777777777777
+Planta__BIM-02_C09,Planta,2,2,1,True,1.047013888888889
+Planta__BIM-02_C10,Planta,2,2,1,True,3.0008333333333335
+Planta__BIM-02_C11,Planta,2,2,2,False,0.9837268518518518
+Planta__BIM-03_C01,Planta,2,2,1,True,3.001388888888889
+Planta__BIM-03_C02,Planta,2,2,1,True,1.0669444444444445
+Planta__BIM-03_C03,Planta,1,1,0,True,0.0
+Planta__BIM-03_C04,Planta,8,8,7,True,12.004791666666666
+Planta__BIM-03_C05,Planta,3,3,2,True,1.992048611111111
+Planta__BIM-03_C06,Planta,4,3,2,True,1.9295717592592592
+Planta__BIM-03_C07,Planta,5,5,4,True,7.0078356481481485
+Planta__BIM-03_C08,Planta,1,1,0,True,0.0
+Planta__BIM-03_C09,Planta,2,2,1,True,0.98125
+Planta__BIM-03_C10,Planta,1,1,0,True,0.0
+Planta__BIM-03_C11,Planta,2,2,2,False,0.9733796296296297
+Planta__BIM-04_C01,Planta,3,3,2,True,3.0034722222222223
+Planta__BIM-04_C02,Planta,1,0,0,True,0.0
+Planta__BIM-04_C03,Planta,2,2,1,True,0.9395833333333333
+Planta__BIM-04_C04,Planta,6,6,5,True,6.997025462962963
+Planta__BIM-04_C05,Planta,1,1,0,True,0.0
+Planta__BIM-04_C06,Planta,2,2,1,True,0.9743518518518518
+Planta__BIM-04_C07,Planta,6,6,5,True,7.007037037037037
+Planta__BIM-04_C08,Planta,1,1,0,True,0.0
+Planta__BIM-04_C09,Planta,4,4,3,True,4.9978240740740745
+Planta__BIM-04_C10,Planta,2,2,2,False,0.9613888888888888
+Planta__BIM-05_C01,Planta,2,2,1,True,1.0260648148148148
+Planta__BIM-05_C02,Planta,4,4,3,True,5.078622685185185
+Planta__BIM-05_C03,Planta,1,1,0,True,0.0
+Planta__BIM-05_C04,Planta,7,7,6,True,20.975625
+Planta__BIM-05_C05,Planta,1,1,0,True,0.0
+Planta__BIM-05_C06,Planta,4,4,3,True,2.974201388888889
+Planta__BIM-05_C07,Planta,2,2,1,True,2.9846643518518516
+Planta__BIM-05_C08,Planta,1,1,0,True,0.0
+Planta__BIM-05_C09,Planta,1,1,0,True,0.0
+Planta__BIM-05_C10,Planta,3,3,2,True,3.9758680555555554
+Planta__BIM-05_C11,Planta,4,4,4,False,3.0338425925925927
+Planta__BIM-06_C01,Planta,13,12,11,True,23.00497685185185
+Planta__BIM-06_C02,Planta,1,1,0,True,0.0
+Planta__BIM-06_C03,Planta,1,1,0,True,0.0
+Planta__BIM-06_C04,Planta,3,3,2,True,1.9799421296296296
+Planta__BIM-06_C05,Planta,5,5,4,True,5.974340277777777
+Planta__BIM-06_C06,Planta,1,1,0,True,0.0
+Planta__BIM-06_C07,Planta,1,1,0,True,0.0
+Planta__BIM-07_C01,Planta,5,5,4,True,6.00650462962963
+Planta__BIM-07_C02,Planta,1,1,0,True,0.0
+Planta__BIM-07_C03,Planta,11,11,10,True,21.956944444444446
+Planta__BIM-07_C04,Planta,2,2,1,True,3.056979166666667
+Planta__BIM-07_C05,Planta,1,1,0,True,0.0
+Planta__BIM-07_C06,Planta,1,1,0,True,0.0
+Planta__BIM-07_C07,Planta,4,4,3,True,5.0034375
+Planta__BIM-07_C08,Planta,2,2,2,False,0.9209837962962963
+Planta__BIM-08_C01,Planta,2,2,1,True,1.0291666666666666
+Planta__BIM-08_C02,Planta,4,4,3,True,5.079050925925926
+Planta__BIM-08_C03,Planta,2,2,1,True,7.989525462962963
+Planta__BIM-08_C04,Planta,1,1,0,True,0.0
+Planta__BIM-08_C05,Planta,1,1,0,True,0.0
+Planta__BIM-08_C06,Planta,1,1,0,True,0.0
+Planta__BIM-08_C07,Planta,3,3,2,True,5.000717592592593
+Planta__BIM-08_C08,Planta,3,3,2,True,1.978900462962963
+Planta__BIM-08_C09,Planta,1,1,0,True,0.0
+Planta__BIM-08_C10,Planta,5,4,3,True,7.028252314814814
+Planta__BIM-08_C11,Planta,3,3,2,True,2.0314930555555555
+Planta__BIM-08_C12,Planta,10,10,10,False,10.989699074074075
+Planta__BIM-09_C01,Planta,6,6,5,True,7.068981481481481
+Planta__BIM-09_C02,Planta,1,1,0,True,0.0
+Planta__BIM-09_C03,Planta,4,4,3,True,5.010925925925926
+Planta__BIM-09_C04,Planta,6,6,5,True,7.9644560185185185
+Planta__BIM-09_C05,Planta,2,2,1,True,2.940011574074074
+Planta__BIM-09_C06,Planta,1,1,0,True,0.0
+Planta__BIM-09_C07,Planta,7,7,6,True,10.009456018518518
+Planta__BIM-09_C08,Planta,3,3,2,True,2.0400347222222224
+Planta__BIM-09_C09,Planta,6,6,5,True,6.947997685185185
+Planta__BIM-10_C01,Planta,4,4,3,True,2.9993055555555554
+Planta__BIM-10_C02,Planta,2,2,1,True,2.012465277777778
+Planta__BIM-10_C03,Planta,2,2,1,True,1.045752314814815
+Planta__BIM-10_C04,Planta,2,2,1,True,0.9803703703703703
+Planta__BIM-10_C05,Planta,4,4,3,True,6.001041666666667
+Planta__BIM-10_C06,Planta,2,2,1,True,0.9816666666666667
+Planta__BIM-10_C07,Planta,7,6,5,True,11.049722222222222
+Planta__BIM-10_C08,Planta,2,2,2,False,0.8757060185185185
+Planta__BIM-11_C01,Planta,3,3,2,True,1.8567013888888888
+Planta__BIM-11_C02,Planta,4,3,2,True,17.002349537037038
+Planta__BIM-11_C03,Planta,2,2,1,True,1.0065972222222221
+Planta__BIM-11_C04,Planta,1,1,0,True,0.0
+Planta__BIM-11_C05,Planta,1,1,0,True,0.0
+Planta__BIM-11_C06,Planta,1,1,0,True,0.0
+Planta__BIM-12_C01,Planta,3,3,2,True,1.8613310185185186
+Planta__BIM-12_C02,Planta,2,2,1,True,3.055150462962963
+Planta__BIM-12_C03,Planta,4,4,3,True,2.9815162037037037
+Planta__BIM-12_C04,Planta,2,2,1,True,0.9256944444444445
+Planta__BIM-12_C05,Planta,1,1,0,True,0.0
+Planta__BIM-12_C06,Planta,2,1,1,False,4.003668981481481
+Planta__BIM-15_C01,Planta,5,3,2,True,6.040092592592592
+Planta__BIM-15_C02,Planta,3,3,2,True,9.152986111111112
+Planta__BIM-15_C03,Planta,2,2,1,True,1.0048611111111112
+Planta__BIM-15_C04,Planta,2,2,1,True,1.0169560185185185
+Planta__BIM-16_C01,Planta,1,1,1,False,0.0
+Planta__TIM 01_C01,Planta,2,2,1,True,1.0381944444444444
+Planta__TIM 01_C02,Planta,1,1,0,True,0.0
+Planta__TIM 01_C03,Planta,1,1,0,True,0.0
+Planta__TIM 01_C04,Planta,2,2,1,True,0.8833333333333333
+Planta__TIM 01_C05,Planta,1,1,0,True,0.0
+Planta__TIM 01_C06,Planta,1,1,0,True,0.0
+Planta__TIM 01_C07,Planta,1,0,0,True,0.0
+Planta__TIM 01_C08,Planta,2,2,1,True,2.976678240740741
+Planta__TIM 01_C09,Planta,1,1,0,True,0.0
+Planta__TIM 01_C10,Planta,1,1,0,True,0.0
+Planta__TIM 01_C11,Planta,7,6,5,True,8.07974537037037
+Planta__TIM 01_C12,Planta,3,3,2,True,1.9764930555555555
+Planta__TIM 01_C13,Planta,2,2,1,True,1.1746064814814814
+Planta__TIM 01_C14,Planta,1,1,0,True,0.0
+Planta__TIM 01_C15,Planta,1,1,0,True,0.0
+Planta__TIM 01_C16,Planta,1,1,0,True,0.0
+Planta__TIM 01_C17,Planta,1,0,0,True,0.0
+Planta__TIM 01_C18,Planta,2,2,1,True,0.903912037037037
+Planta__TIM 01_C19,Planta,1,0,0,True,0.0
+Planta__TIM 01_C20,Planta,1,1,0,True,0.0
+Planta__TIM 02_C01,Planta,3,3,2,True,2.022222222222222
+Planta__TIM 02_C02,Planta,1,1,0,True,0.0
+Planta__TIM 02_C03,Planta,3,3,2,True,1.9215277777777777
+Planta__TIM 02_C04,Planta,1,1,0,True,0.0
+Planta__TIM 02_C05,Planta,1,0,0,True,0.0
+Planta__TIM 02_C06,Planta,1,1,0,True,0.0
+Planta__TIM 02_C07,Planta,2,2,1,True,0.9910416666666667
+Planta__TIM 02_C08,Planta,1,0,0,True,0.0
+Planta__TIM 02_C09,Planta,1,1,0,True,0.0
+Planta__TIM 02_C10,Planta,3,3,2,True,4.060416666666667
+Planta__TIM 02_C11,Planta,3,2,1,True,2.0357986111111113
+Planta__TIM 02_C12,Planta,6,6,5,True,7.039456018518519
+Planta__TIM 02_C13,Planta,1,1,0,True,0.0
+Planta__TIM 02_C14,Planta,1,1,0,True,0.0
+Planta__TIM 02_C15,Planta,1,0,0,True,0.0
+Planta__TIM 02_C16,Planta,2,2,1,True,0.9039467592592593
+Planta__TIM 02_C17,Planta,1,1,0,True,0.0
+Planta__TIM 02_C18,Planta,1,1,0,True,0.0

@@ -1,0 +1,213 @@
+
+==============================================================================
+1. DESCRIPCION DE LA BASE
+==============================================================================
+Periodo: 2026-07-07 a 2026-09-04 (59 dias)
+Registros: 746 | recipientes: 31 | ciclos: 229
+
+Por localidad:
+              registros  recipientes  ciclos
+Localidad                                  
+Laboratorio        336           15      80
+Planta             410           16     149
+
+Registros por recipiente: min 1 | mediana 30 | max 37
+
+Estado:
+ Estado
+Observación        467
+Descarte           212
+Producto            53
+NaN                  7
+Inóculo Cliente      4
+Crecimiento          2
+Inóculo Planta       1
+
+Ritmo:
+ Ritmo
+Rápido          240
+Declive         196
+Moderado        117
+Estacionario    104
+NaN              89
+
+OD disponible en 667 de 746 registros (89.4%); faltante: 79
+OD sin los marcados como altos: min 0.144 | mediana 0.681 | max 2.127
+
+OD por localidad:
+              count   mean    std    min    25%    50%    75%    max
+Localidad                                                          
+Laboratorio  275.0  0.886  0.316  0.170  0.620  0.912  1.074  2.127
+Planta       391.0  0.593  0.203  0.144  0.444  0.567  0.738  1.664
+
+Intervalo entre registros consecutivos del mismo recipiente (dias): mediana 1.03; 63% <= 1.1 d; 12% > 3.1 d; max 21.0
+
+==============================================================================
+2. CICLOS Y EMBUDO DE SELECCION (conteo por ciclo, no por segmento)
+==============================================================================
+Ciclos totales: 229
+Ciclos que terminan en descarte: 212
+Ciclos con >=3 OD (incluye descarte; criterio 'Candidato_Revision' del script original): 110
+Ciclos con >=3 OD validos (sin descarte y con edad): 75
+Ciclos con >=5 OD validos (sin descarte y con edad): 28
+Ciclos con >=7 OD validos (sin descarte y con edad): 11
+
+OD validos por ciclo (cuantos ciclos tienen cada cantidad):
+ OD_validos
+0     65
+1     46
+2     43
+3     36
+4     11
+5     10
+6      7
+7      8
+10     2
+11     1
+
+Duracion en dias de los ciclos con >=3 OD validos:
+ count    75.0
+mean      7.6
+std       4.8
+min       1.8
+25%       4.0
+50%       7.0
+75%       9.1
+max      23.0
+
+==============================================================================
+3. CALIDAD DE VARIABLES AMBIENTALES
+==============================================================================
+% de registros sin dato, por variable (toda la base):
+pH                   6.4
+Temperatura (°C)     6.4
+EC                   6.4
+Volumen (L)          4.8
+Luces encendidas    20.1
+Aire encendido      31.1
+
+pH: 2 valores fuera de [4, 11]
+
+Temperatura (°C): 3 valores fuera de [5, 35]
+
+EC: 18 valores fuera de [200, 4000]
+
+Detalle (revisar si hay columnas intercambiadas o decimales mal puestos):
+        variable                 Ciclo_ID            Fecha   valor      pH       T      EC
+              pH Laboratorio__TOTEM 1_C03 2026-08-07 16:44    1.95    1.95   17.32  903.00
+              pH       Planta__TIM 02_C15 2026-08-31 15:48 2055.00 2055.00   19.85    8.17
+Temperatura (°C) Laboratorio__TOTEM 1_C03 2026-08-03 14:28  948.00    6.81  948.00   17.53
+Temperatura (°C) Laboratorio__TOTEM 3_C06 2026-08-26 15:51  878.00    6.34  878.00   19.70
+Temperatura (°C)       Planta__TIM 01_C13 2026-08-21 20:53 1984.00    7.61 1984.00 1689.00
+              EC Laboratorio__BIDON 5_C01 2026-08-21 14:47   19.18    8.22   18.56   19.18
+              EC Laboratorio__BIDON 6_C01 2026-08-21 14:47   19.04    7.89   17.82   19.04
+              EC Laboratorio__TOTEM 1_C03 2026-08-03 14:28   17.53    6.81  948.00   17.53
+              EC Laboratorio__TOTEM 3_C06 2026-08-26 15:51   19.70    6.34  878.00   19.70
+              EC Laboratorio__TOTEM 4_C07 2026-08-31 15:37   14.32    8.93   22.12   14.32
+              EC Laboratorio__TOTEM 4_C09 2026-09-02 16:10   14.21    8.82   20.53   14.21
+              EC Laboratorio__TOTEM 4_C09 2026-09-04 18:23   18.66    8.83   19.96   18.66
+              EC Laboratorio__TOTEM 5_C03 2026-08-05 20:00   14.68    8.72   16.39   14.68
+              EC Laboratorio__TOTEM 7_C01 2026-07-10 17:08   19.13    8.44   19.13   19.13
+              EC Laboratorio__TOTEM 7_C04 2026-08-10 20:04   14.26    8.08   16.83   14.26
+              EC Laboratorio__TOTEM 8_C01 2026-07-09 17:17   12.15    8.69   17.95   12.15
+              EC Laboratorio__TOTEM 8_C02 2026-07-23 17:15   12.44    7.70   15.35   12.44
+              EC Laboratorio__TOTEM 8_C03 2026-08-07 18:13   15.21    6.88   15.73   15.21
+              EC Laboratorio__TOTEM 8_C04 2026-08-10 20:06   14.49    7.45   16.47   14.49
+              EC Laboratorio__TOTEM 8_C06 2026-08-25 16:18   16.96    8.38   19.29   16.96
+              EC       Planta__BIM-07_C01 2026-07-08 16:03   12.69    9.13   14.22   12.69
+              EC       Planta__BIM-08_C02 2026-07-13 15:40   14.71    8.61   15.14   14.71
+              EC       Planta__TIM 02_C15 2026-08-31 15:48    8.17 2055.00   19.85    8.17
+
+Valores fuera de rango en las 3 secuencias prioritarias: 0
+
+% sin dato en las 3 secuencias prioritarias (sin descarte):
+                      pH  Temperatura (°C)    EC  Volumen (L)  Luces encendidas  Aire encendido
+Ciclo_ID                                                                                       
+Planta__BIM-02_C01   0.0               0.0   0.0          0.0               0.0            71.4
+Planta__BIM-02_C04  12.5              12.5  12.5         12.5               0.0             0.0
+Planta__BIM-08_C12   0.0               0.0   0.0          0.0               0.0             0.0
+
+==============================================================================
+4. REGISTROS DE DESCARTE: cambio de OD respecto al registro previo
+==============================================================================
+Registros con Estado=Descarte: 212 (28.4% de la base)
+Ritmo en esos registros:
+ Ritmo
+Declive         196
+NaN              14
+Rápido            1
+Estacionario      1
+
+Ciclos comparables: 146 | con caida de OD en el descarte: 145 (99%)
+Cambio relativo (%): mediana -29.4 | cuartiles -56.2 a -7.8
+
+==============================================================================
+5. TASA DE CRECIMIENTO POR SECUENCIA (regresion log-lineal de ln OD)
+==============================================================================
+r en 1/dia (pendiente de ln OD). 'fecha' = dias calendario; 'edad' = Dias cultivo registrados.
+Con n < 5 no interpretar: la pendiente es muy inestable.
+
+       Secuencia    Clasificacion  n  rango_dias  gap_max_dias  r_fecha  se_fecha  R2_fecha  t_duplicacion_dias  r_edad
+    P:BIM-08_C12 Prioritario para 10      10.990         3.006    0.044     0.005     0.905              15.846   0.044
+    P:BIM-02_C01 Prioritario para  7       8.009         3.003    0.038     0.006     0.889              18.116   0.038
+    P:BIM-02_C04 Prioritario para  7       8.952         4.028    0.065     0.003     0.992              10.583   0.065
+    P:BIM-02_C06 Caracterización   6       7.984         3.998    0.047     0.010     0.859              14.700   0.047
+    P:BIM-09_C07 Caracterización   6       7.041         3.019    0.044     0.011     0.807              15.706   0.044
+    P:BIM-01_C06 Caracterización   5       5.973         2.999    0.102     0.011     0.965               6.810   0.101
+    P:BIM-04_C04 Caracterización   5       6.000         2.986    0.043     0.019     0.625              16.302   0.042
+    P:BIM-04_C07 Caracterización   5       5.998         3.064    0.002     0.003     0.100             412.904   0.002
+    P:BIM-09_C09 Caracterización   5       6.090         3.007    0.077     0.028     0.716               9.046   0.077
+    P:BIM-10_C07 Caracterización   5       6.008         3.058    0.018     0.004     0.859              39.243   0.018
+    P:BIM-06_C01 Exploratorio con 11      22.006         7.990    0.010     0.002     0.821              70.839   0.010
+    P:BIM-07_C03 Exploratorio con 10      20.970         7.991    0.033     0.006     0.802              21.128   0.033
+   L:TOTEM 1_C02 Exploratorio con  7      15.039         8.082    0.056     0.007     0.934              12.437   0.099
+   L:TOTEM 2_C02 Exploratorio con  7      15.020         8.499    0.031     0.008     0.771              22.265   0.058
+   L:TOTEM 3_C02 Exploratorio con  7      15.013         8.083    0.038     0.005     0.909              18.228   0.064
+    P:BIM-03_C04 Exploratorio con  7      11.020         4.025    0.016     0.007     0.518              43.482   0.015
+    P:BIM-01_C03 Exploratorio con  6      13.990         7.996    0.005     0.001     0.907             130.374   0.005
+    P:BIM-05_C04 Exploratorio con  6       6.999         2.982    0.008     0.006     0.330              82.576   0.007
+    P:BIM-01_C04 Insuficiente par  5       3.955         1.004    0.031     0.022     0.406              22.367   0.042
+    P:BIM-09_C01 Insuficiente par  5       6.002         3.003    0.035     0.005     0.939              19.726   0.032
+    P:BIM-09_C04 Insuficiente par  5       6.981         4.028    0.003     0.005     0.116             220.703   0.002
+    P:TIM 01_C11 Insuficiente par  5       6.044         3.090    0.035     0.003     0.973              19.831   0.031
+L:TOTEM 1_C06_S1 Insuficiente par  4       6.958         4.931   -0.179     0.055     0.840                 NaN  -0.179
+L:TOTEM 5_C05_S2 Insuficiente par  4       5.066         3.026    0.064     0.002     0.998              10.765   0.065
+L:TOTEM 7_C05_S2 Insuficiente par  4       5.060         3.022    0.144     0.002     1.000               4.818   0.145
+ P:TIM 02_C12_S1 Insuficiente par  4       3.054         1.123   -0.021     0.044     0.105                 NaN  -0.001
+   L:BIDON 1_C01 Insuficiente par  3       6.067         5.043    0.088     0.013     0.980               7.884   0.089
+   L:BIDON 2_C01 Insuficiente par  3       6.067         5.043    0.067     0.008     0.987              10.394   0.067
+L:TOTEM 2_C06_S1 Insuficiente par  3       2.026         1.076    0.144     0.011     0.994               4.808   0.146
+L:TOTEM 2_C06_S2 Insuficiente par  3       1.109         1.081    0.133     0.003     1.000               5.215   0.146
+L:TOTEM 3_C06_S1 Insuficiente par  3       2.027         1.076    0.127     0.003     0.999               5.443   0.129
+L:TOTEM 3_C06_S2 Insuficiente par  3       2.108         1.080    0.309     0.057     0.967               2.246   0.326
+L:TOTEM 5_C05_S1 Insuficiente par  3       2.051         1.122    0.147     0.060     0.857               4.709   0.148
+L:TOTEM 7_C05_S1 Insuficiente par  3       2.051         1.123    0.083     0.030     0.887               8.316   0.084
+L:TOTEM 1_C06_S2 Insuficiente par  2       0.808         0.808      NaN       NaN       NaN                 NaN     NaN
+ P:TIM 02_C12_S2 Insuficiente par  1       0.000           NaN      NaN       NaN       NaN                 NaN     NaN
+
+Secuencias con n>=5: 22 | con r>0: 22 | r mediana: 0.035 1/d | tiempo de duplicacion mediano: 19.8 d
+
+==============================================================================
+6. TABLA CONSOLIDADA DE MODELOS (3 secuencias prioritarias)
+==============================================================================
+                                               P:BIM-02_C01   P:BIM-02_C04                  P:BIM-08_C12
+n_mediciones                                              7              7                            10
+r_exp (1/d)                                        0.039563       0.064398                      0.045371
+t_duplicacion_exp (d)                             17.519903      10.763413                     15.277293
+RMSE_ajuste_exp                                     0.03414       0.012199                      0.026048
+RMSE_ajuste_baranyi                                0.024029       0.012199                      0.022738
+RMSE_ajuste_logistico                              0.034142       0.009162                       0.02605
+AICc_exp                                         -40.281824     -54.690114                    -67.242209
+AICc_baranyi                                     -38.198642      -47.69011                     -65.67468
+AICc_logistico                                   -33.281229     -51.697174                    -62.955106
+aviso_logistico                K alcanzó el límite superior                 K alcanzó el límite superior
+q0_baranyi                                         0.008512  999999.999987                      0.120446
+RMSE_LOO_exp                                       0.053281       0.019098                      0.031849
+RMSE_LOO_baranyi                                   0.055133       0.019098                      0.043633
+ajustes_baranyi_q0_en_limite                              1              7                             0
+N_pred_origen_movil                                       2              2                             5
+MAE_origen_movil_persistencia                         0.093         0.0405                        0.0366
+MAE_origen_movil_exp                               0.070475       0.022702                      0.043987
+MAE_origen_movil_logistico                         0.094646       0.027077                      0.039662
+
+Listo. Resumen en datos_informe\resumen.txt y tablas CSV en datos_informe/

@@ -1,0 +1,186 @@
+Ciclo_ID,Secuencia,Fecha,Edad,OD,Estado,OD_Alta_Revisar,t,OD_norm,ln_OD_norm,Clasificacion
+Laboratorio__BIDON 1_C01,Laboratorio__BIDON 1_C01,2026-08-21 14:45:32,0,0.596,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__BIDON 1_C01,Laboratorio__BIDON 1_C01,2026-08-26 15:46:51,5,0.882,Observación,False,5,1.4798657718120807,0.39195138894144166,Insuficiente para caracterizar
+Laboratorio__BIDON 1_C01,Laboratorio__BIDON 1_C01,2026-08-27 16:21:51,6,1.046,Observación,False,6,1.75503355704698,0.5624879775595185,Insuficiente para caracterizar
+Laboratorio__BIDON 2_C01,Laboratorio__BIDON 2_C01,2026-08-21 14:45:48,0,0.622,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__BIDON 2_C01,Laboratorio__BIDON 2_C01,2026-08-26 15:47:04,5,0.898,Observación,False,5,1.4437299035369775,0.3672299755630202,Insuficiente para caracterizar
+Laboratorio__BIDON 2_C01,Laboratorio__BIDON 2_C01,2026-08-27 16:22:15,6,0.916,Observación,False,6,1.4726688102893892,0.3870762719349509,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-13 13:22:00,2,0.475,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-14 16:12:47,4,0.527,Observación,False,2,1.1094736842105264,0.10388574450672118,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-15 15:19:00,5,0.635,Observación,False,3,1.336842105263158,0.29031019485805054,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-23 17:17:00,7,0.748,Observación,False,5,1.5747368421052632,0.4540881739398361,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-24 22:34:00,9,0.896,Observación,False,7,1.8863157894736844,0.6346256089402894,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-27 14:37:00,11,1.164,Observación,False,9,2.4505263157894737,0.8963028242567419,Exploratorio con revisión
+Laboratorio__TOTEM 1_C02,Laboratorio__TOTEM 1_C02,2026-07-28 14:18:00,12,1.226,Observación,False,10,2.5810526315789475,0.9481973124615155,Exploratorio con revisión
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S1,2026-08-24 15:09:00,3,0.906,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S1,2026-08-25 13:59:00,4,0.998,Observación,False,1,1.1015452538631347,0.09671397026848472,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S1,2026-08-26 15:49:00,5,1.116,Observación,False,2,1.2317880794701987,0.20846683689827697,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S1,2026-08-31 14:09:00,10,0.302,Observación,False,7,0.3333333333333333,-1.0986122886681098,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S2,2026-09-01 21:23:00,0,0.5,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 1_C06,Laboratorio__TOTEM 1_C06_S2,2026-09-02 16:47:00,1,0.71,Observación,False,1,1.42,0.35065687161316933,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-13 13:50:00,2,0.926,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-14 16:14:00,4,1.062,Observación,False,2,1.1468682505399568,0.13703496715570473,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-15 15:20:00,5,1.174,Observación,False,3,1.2678185745140387,0.2372977657418622,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-24 03:19:00,8,1.152,Observación,False,6,1.2440604751619868,0.21838060660965697,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-24 22:34:00,9,1.3,Observación,False,7,1.4038876889848813,0.3392453088034488,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-27 14:40:22,11,1.581,Observación,False,9,1.7073434125269977,0.5349386025632926,Exploratorio con revisión
+Laboratorio__TOTEM 2_C02,Laboratorio__TOTEM 2_C02,2026-07-28 14:19:00,12,1.794,Observación,False,10,1.937365010799136,0.661328807972562,Exploratorio con revisión
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S1,2026-08-24 15:12:00,3,1.052,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S1,2026-08-25 14:00:00,4,1.23,Observación,False,1,1.1692015209125475,0.15632105506880797,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S1,2026-08-26 15:50:00,5,1.41,Observación,False,2,1.3403041825095057,0.29289659007455876,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S2,2026-09-01 14:10:00,3,0.842,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S2,2026-09-01 14:49:55,3,0.842,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 2_C06,Laboratorio__TOTEM 2_C06_S2,2026-09-02 16:47:00,4,0.974,Observación,False,1,1.156769596199525,0.14563128940020845,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-13 14:00:00,2,0.916,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-14 16:17:46,3,1.014,Observación,False,1,1.1069868995633187,0.10164181947699819,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-15 15:21:00,4,1.108,Observación,False,2,1.2096069868995634,0.19029550263309888,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-23 17:21:00,7,1.24,Observación,False,5,1.353711790393013,0.30285029392495216,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-24 22:34:00,9,1.41,Observación,False,7,1.5393013100436679,0.43132861869808353,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-27 14:40:38,11,1.596,Observación,False,9,1.74235807860262,0.5552394133356238,Exploratorio con revisión
+Laboratorio__TOTEM 3_C02,Laboratorio__TOTEM 3_C02,2026-07-28 14:19:00,12,1.881,Observación,False,10,2.0534934497816595,0.7195424646269002,Exploratorio con revisión
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S1,2026-08-24 15:12:00,3,1.074,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S1,2026-08-25 14:01:00,4,1.206,Observación,False,1,1.1229050279329609,0.11591910221832073,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S1,2026-08-26 15:51:00,5,1.39,Observación,False,2,1.2942271880819365,0.2579137510559273,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S2,2026-08-31 14:12:00,2,0.547,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S2,2026-09-01 14:51:16,3,0.834,Observación,False,1,1.5246800731261425,0.4217845999367655,Insuficiente para caracterizar
+Laboratorio__TOTEM 3_C06,Laboratorio__TOTEM 3_C06_S2,2026-09-02 16:47:00,4,1.05,Observación,False,2,1.919561243144424,0.6520966407295877,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S1,2026-08-17 15:21:00,10,0.798,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S1,2026-08-18 18:16:00,11,1.044,Observación,False,1,1.3082706766917294,0.2687061709927753,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S1,2026-08-19 16:34:00,12,1.072,Observación,False,2,1.3433583959899749,0.2951727441809385,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S2,2026-08-21 15:37:00,1,0.617,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S2,2026-08-24 16:14:00,4,0.758,Observación,False,3,1.2285251215559156,0.20581436173698378,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S2,2026-08-25 16:25:00,5,0.798,Observación,False,4,1.293354943273906,0.25723957354442095,Insuficiente para caracterizar
+Laboratorio__TOTEM 5_C05,Laboratorio__TOTEM 5_C05_S2,2026-08-26 17:11:34,6,0.856,Observación,False,5,1.3873581847649918,0.32740135223635425,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S1,2026-08-17 15:22:31,10,0.822,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S1,2026-08-18 18:19:00,11,0.95,Observación,False,1,1.1557177615571776,0.14472158953840664,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S1,2026-08-19 16:36:00,12,0.972,Observación,False,2,1.1824817518248176,0.16761540940425926,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S2,2026-08-21 15:46:00,0,0.587,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S2,2026-08-24 16:17:00,3,0.898,Observación,False,3,1.5298126064735946,0.42514524847410323,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S2,2026-08-25 16:27:00,4,1.054,Observación,False,4,1.7955706984667805,0.5853229092732114,Insuficiente para caracterizar
+Laboratorio__TOTEM 7_C05,Laboratorio__TOTEM 7_C05_S2,2026-08-26 17:12:08,5,1.212,Observación,False,5,2.06473594548552,0.7250023468011635,Insuficiente para caracterizar
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-15 14:58:14,43,0.664,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-23 14:52:00,51,0.684,Observación,False,8,1.0301204819277108,0.02967576814611654,Exploratorio con revisión
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-24 16:02:29,53,0.702,Observación,False,10,1.0572289156626504,0.055651254549377104,Exploratorio con revisión
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-27 15:30:00,56,0.715,Observación,False,13,1.0768072289156625,0.07400039321757367,Exploratorio con revisión
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-28 14:48:54,56,0.71,Observación,False,13,1.069277108433735,0.06698282055892722,Exploratorio con revisión
+Planta__BIM-01_C03,Planta__BIM-01_C03,2026-07-29 14:44:18,57,0.71,Observación,False,14,1.069277108433735,0.06698282055892722,Exploratorio con revisión
+Planta__BIM-01_C04,Planta__BIM-01_C04,2026-08-03 15:15:20,63,0.739,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Planta__BIM-01_C04,Planta__BIM-01_C04,2026-08-04 14:56:14,63,0.73,Observación,False,0,0.9878213802435724,-0.012253386805765001,Insuficiente para caracterizar
+Planta__BIM-01_C04,Planta__BIM-01_C04,2026-08-05 14:22:49,64,0.726,Observación,False,1,0.9824086603518267,-0.017747906123405755,Insuficiente para caracterizar
+Planta__BIM-01_C04,Planta__BIM-01_C04,2026-08-06 14:04:10,65,0.724,Observación,False,2,0.979702300405954,-0.020506528562485436,Insuficiente para caracterizar
+Planta__BIM-01_C04,Planta__BIM-01_C04,2026-08-07 14:10:36,66,0.864,Observación,False,3,1.16914749661705,0.15627484785585385,Insuficiente para caracterizar
+Planta__BIM-01_C06,Planta__BIM-01_C06,2026-08-27 14:58:29,7,0.416,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-01_C06,Planta__BIM-01_C06,2026-08-28 14:13:18,8,0.498,Observación,False,1,1.1971153846153846,0.1799148167633896,Caracterización exploratoria
+Planta__BIM-01_C06,Planta__BIM-01_C06,2026-08-31 14:12:26,11,0.595,Observación,False,4,1.4302884615384615,0.3578761452843664,Caracterización exploratoria
+Planta__BIM-01_C06,Planta__BIM-01_C06,2026-09-01 14:17:00,12,0.73,Observación,False,5,1.7548076923076923,0.5623592738811736,Caracterización exploratoria
+Planta__BIM-01_C06,Planta__BIM-01_C06,2026-09-02 14:19:00,13,0.796,Observación,False,6,1.9134615384615385,0.6489139255831198,Caracterización exploratoria
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-07 14:50:32,19,0.674,Inóculo Cliente,False,0,1.0,0.0,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-08 15:34:11,20,0.709,Producto,False,1,1.0519287833827893,0.05062541561982043,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-09 14:52:00,21,0.76,Producto,False,2,1.1275964391691393,0.1200883223680696,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-10 14:51:00,22,0.76,Producto,False,3,1.1275964391691393,0.1200883223680696,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-13 14:55:37,25,0.8,Producto,False,6,1.1869436201780414,0.1713816167556202,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-14 16:34:22,26,0.866,Producto,False,7,1.2848664688427298,0.250654797650128,Prioritario para caracterización
+Planta__BIM-02_C01,Planta__BIM-02_C01,2026-07-15 15:04:03,27,0.986,Producto,False,8,1.4629080118694362,0.3804262436903284,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-07-27 15:40:00,2,0.441,Observación,False,0,1.0,0.0,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-07-28 15:04:12,3,0.479,Observación,False,1,1.0861678004535147,0.08265572196406919,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-07-29 14:51:43,4,0.532,Observación,False,2,1.2063492063492065,0.1875986138947985,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-07-30 14:43:17,5,0.553,Observación,False,3,1.2539682539682542,0.22631312607548898,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-08-03 15:23:04,9,0.713,Observación,False,7,1.6167800453514738,0.48043654496744986,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-08-04 15:04:25,10,0.778,Observación,False,8,1.7641723356009071,0.5676816487315457,Prioritario para caracterización
+Planta__BIM-02_C04,Planta__BIM-02_C04,2026-08-05 14:31:13,11,0.794,Observación,False,9,1.800453514739229,0.5880385858002898,Prioritario para caracterización
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-11 14:42:00,17,0.596,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-12 13:50:36,18,0.613,Observación,False,1,1.028523489932886,0.028124268870861627,Caracterización exploratoria
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-13 14:20:10,19,0.633,Observación,False,2,1.0620805369127517,0.060229755078826476,Caracterización exploratoria
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-14 14:17:18,20,0.645,Observación,False,3,1.0822147651006713,0.07900964973042285,Caracterización exploratoria
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-18 14:15:00,24,0.734,Observación,False,7,1.2315436241610738,0.20826836154916578,Caracterización exploratoria
+Planta__BIM-02_C06,Planta__BIM-02_C06,2026-08-19 14:18:30,25,0.928,Observación,False,8,1.557046979865772,0.4427910657208509,Caracterización exploratoria
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-23 15:05:00,7,0.447,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-24 16:10:22,9,0.462,Observación,False,2,1.0335570469798658,0.03300629646817008,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-27 15:49:00,12,0.52,Observación,False,5,1.1633109619686801,0.15127021696190424,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-28 15:14:01,13,0.54,Observación,False,6,1.2080536912751678,0.18901054494475125,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-29 15:00:52,13,0.539,Observación,False,6,1.2058165548098434,0.18715697629542832,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-07-30 14:57:13,14,0.553,Observación,False,7,1.2371364653243848,0.21279940690876598,Exploratorio con revisión
+Planta__BIM-03_C04,Planta__BIM-03_C04,2026-08-03 15:33:46,19,0.516,Observación,False,12,1.1543624161073827,0.14354817086799398,Exploratorio con revisión
+Planta__BIM-04_C04,Planta__BIM-04_C04,2026-07-23 15:11:00,13,0.309,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-04_C04,Planta__BIM-04_C04,2026-07-24 16:17:13,14,0.321,Observación,False,1,1.0388349514563107,0.03809984623227038,Caracterización exploratoria
+Planta__BIM-04_C04,Planta__BIM-04_C04,2026-07-27 15:57:00,17,0.342,Observación,False,4,1.1067961165048545,0.10146946016485985,Caracterización exploratoria
+Planta__BIM-04_C04,Planta__BIM-04_C04,2026-07-28 15:15:41,18,0.336,Observación,False,5,1.0873786407766992,0.08376988306545895,Caracterización exploratoria
+Planta__BIM-04_C04,Planta__BIM-04_C04,2026-07-29 15:10:50,19,0.44,Observación,False,6,1.4239482200647249,0.35343345001456133,Caracterización exploratoria
+Planta__BIM-04_C07,Planta__BIM-04_C07,2026-08-06 14:25:06,27,0.327,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-04_C07,Planta__BIM-04_C07,2026-08-07 14:35:18,28,0.321,Observación,False,1,0.981651376146789,-0.018519047767237527,Caracterización exploratoria
+Planta__BIM-04_C07,Planta__BIM-04_C07,2026-08-10 16:07:26,31,0.32,Observación,False,4,0.9785932721712538,-0.021639175103481182,Caracterización exploratoria
+Planta__BIM-04_C07,Planta__BIM-04_C07,2026-08-11 15:02:15,32,0.325,Observación,False,5,0.9938837920489296,-0.006134988567515944,Caracterización exploratoria
+Planta__BIM-04_C07,Planta__BIM-04_C07,2026-08-12 14:21:41,33,0.331,Observación,False,6,1.0122324159021407,0.012158204479809583,Caracterización exploratoria
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-23 15:18:00,61,0.886,Observación,False,0,1.0,0.0,Exploratorio con revisión
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-24 16:28:11,63,0.892,Observación,False,2,1.0067720090293453,0.00674918197492833,Exploratorio con revisión
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-27 16:02:00,66,0.848,Observación,False,5,0.9571106094808126,-0.04383631481317791,Exploratorio con revisión
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-28 15:33:28,67,0.904,Observación,False,6,1.020316027088036,0.02011240978709547,Exploratorio con revisión
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-29 15:18:42,67,0.946,Observación,False,6,1.0677200902934536,0.06552561844679722,Exploratorio con revisión
+Planta__BIM-05_C04,Planta__BIM-05_C04,2026-07-30 15:16:27,68,0.94,Observación,False,7,1.0609480812641083,0.059162924658968614,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-07 15:18:12,27,0.687,Crecimiento,False,0,1.0,0.0,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-08 15:56:14,28,0.711,Producto,False,1,1.0349344978165937,0.0343381375808914,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-09 15:07:00,29,0.748,Producto,False,2,1.088791848617176,0.08506868575212773,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-13 15:26:10,33,0.77,Producto,False,6,1.1208151382823872,0.11405622262538022,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-14 17:02:00,34,0.768,Producto,False,7,1.1179039301310043,0.11145544092532278,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-15 15:38:57,35,0.806,Producto,False,8,1.173216885007278,0.1597494502842789,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-23 15:24:00,43,0.812,Producto,False,16,1.1819505094614264,0.16716604793932857,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-24 16:35:11,44,0.838,Producto,False,17,1.219796215429403,0.1986838082597336,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-27 16:09:00,47,0.808,Producto,False,20,1.1761280931586608,0.16222776629874605,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-28 15:42:55,48,0.878,Producto,False,21,1.2780203784570596,0.24531230141276728,Exploratorio con revisión
+Planta__BIM-06_C01,Planta__BIM-06_C01,2026-07-29 15:26:30,49,0.946,Producto,False,22,1.3770014556040755,0.31990827682952877,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-15 15:46:00,27,0.544,Inóculo Cliente,False,0,1.0,0.0,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-23 15:33:00,35,0.578,Observación,False,8,1.0624999999999998,0.06062462181643463,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-24 15:43:00,36,0.583,Observación,False,9,1.071691176470588,0.06923793949454962,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-27 16:17:00,39,0.6,Crecimiento,False,12,1.102941176470588,0.09798040836020361,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-28 15:51:47,40,0.664,Inóculo Planta,False,13,1.2205882352941175,0.19933290262049114,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-29 15:34:34,41,0.698,Inóculo Cliente,False,14,1.2830882352941175,0.24926985590642975,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-07-30 15:31:03,42,0.732,Producto,False,15,1.3455882352941175,0.29683126710536883,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-08-03 15:57:02,46,0.868,Producto,False,19,1.5955882352941175,0.4672424678044075,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-08-04 15:32:47,47,0.894,Producto,False,20,1.6433823529411764,0.4967565283175715,Exploratorio con revisión
+Planta__BIM-07_C03,Planta__BIM-07_C03,2026-08-05 15:02:42,48,1.122,Producto,False,21,2.0625,0.723918839226699,Exploratorio con revisión
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-24 15:04:00,26,0.35,Observación,False,0,1.0,0.0,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-25 14:39:00,27,0.404,Observación,False,1,1.1542857142857144,0.14348172347769078,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-26 14:45:24,28,0.417,Observación,False,2,1.1914285714285715,0.17515306731534214,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-27 15:35:44,29,0.41,Observación,False,3,1.1714285714285715,0.1582240052148942,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-28 15:02:09,30,0.444,Observación,False,4,1.2685714285714287,0.23789140794876548,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-08-31 15:10:51,33,0.443,Observación,False,7,1.2657142857142858,0.23563661556167634,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-09-01 15:08:00,34,0.499,Observación,False,8,1.4257142857142857,0.3546729412680593,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-09-02 15:08:11,35,0.537,Observación,False,9,1.5342857142857145,0.42806494002540546,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-09-03 17:10:00,36,0.614,Observación,False,10,1.7542857142857144,0.5620617736636832,Prioritario para caracterización
+Planta__BIM-08_C12,Planta__BIM-08_C12,2026-09-04 14:49:10,37,0.603,Observación,False,11,1.7228571428571429,0.5439840422437261,Prioritario para caracterización
+Planta__BIM-09_C01,Planta__BIM-09_C01,2026-07-07 15:44:32,34,0.663,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Planta__BIM-09_C01,Planta__BIM-09_C01,2026-07-08 16:23:27,35,0.697,Observación,False,1,1.051282051282051,0.0500104205746612,Insuficiente para caracterizar
+Planta__BIM-09_C01,Planta__BIM-09_C01,2026-07-09 15:32:00,35,0.744,Observación,False,1,1.1221719457013575,0.11526604464722937,Insuficiente para caracterizar
+Planta__BIM-09_C01,Planta__BIM-09_C01,2026-07-10 15:43:00,36,0.766,Observación,False,2,1.1553544494720964,0.1444071795547287,Insuficiente para caracterizar
+Planta__BIM-09_C01,Planta__BIM-09_C01,2026-07-13 15:47:10,40,0.822,Observación,False,6,1.2398190045248867,0.21496540487031726,Insuficiente para caracterizar
+Planta__BIM-09_C04,Planta__BIM-09_C04,2026-07-29 15:50:00,56,0.74,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Planta__BIM-09_C04,Planta__BIM-09_C04,2026-07-30 15:45:35,57,0.764,Observación,False,1,1.0324324324324325,0.03191760296830516,Insuficiente para caracterizar
+Planta__BIM-09_C04,Planta__BIM-09_C04,2026-08-03 16:26:25,61,0.742,Observación,False,5,1.0027027027027027,0.0026990569691649835,Insuficiente para caracterizar
+Planta__BIM-09_C04,Planta__BIM-09_C04,2026-08-04 15:51:59,62,0.74,Observación,False,6,1.0,0.0,Insuficiente para caracterizar
+Planta__BIM-09_C04,Planta__BIM-09_C04,2026-08-05 15:23:16,62,0.79,Observación,False,6,1.0675675675675675,0.06538275926285171,Insuficiente para caracterizar
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-14 14:57:23,1,0.314,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-17 15:24:33,4,0.32,Observación,False,3,1.019108280254777,0.01892800988551886,Caracterización exploratoria
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-18 16:13:00,5,0.346,Observación,False,4,1.1019108280254777,0.09704578914947087,Caracterización exploratoria
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-19 14:54:47,6,0.357,Observación,False,5,1.1369426751592355,0.12834279587138558,Caracterización exploratoria
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-20 15:11:00,7,0.382,Observación,False,6,1.21656050955414,0.19602762269832177,Caracterización exploratoria
+Planta__BIM-09_C07,Planta__BIM-09_C07,2026-08-21 15:56:58,8,0.437,Observación,False,7,1.39171974522293,0.3305402091873368,Caracterización exploratoria
+Planta__BIM-09_C09,Planta__BIM-09_C09,2026-08-28 15:08:46,15,0.449,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-09_C09,Planta__BIM-09_C09,2026-08-31 15:19:29,18,0.437,Observación,False,3,0.9732739420935412,-0.02708969264666411,Caracterización exploratoria
+Planta__BIM-09_C09,Planta__BIM-09_C09,2026-09-01 15:20:00,19,0.624,Observación,False,4,1.3897550111358574,0.32912748062717334,Caracterización exploratoria
+Planta__BIM-09_C09,Planta__BIM-09_C09,2026-09-02 15:17:01,20,0.642,Observación,False,5,1.4298440979955456,0.3575654159477068,Caracterización exploratoria
+Planta__BIM-09_C09,Planta__BIM-09_C09,2026-09-03 17:18:00,21,0.679,Observación,False,6,1.512249443207127,0.41359823981644184,Caracterización exploratoria
+Planta__BIM-10_C07,Planta__BIM-10_C07,2026-08-07 15:08:24,22,0.444,Observación,False,0,1.0,0.0,Caracterización exploratoria
+Planta__BIM-10_C07,Planta__BIM-10_C07,2026-08-10 16:32:00,25,0.468,Observación,False,3,1.0540540540540542,0.05264373348542209,Caracterización exploratoria
+Planta__BIM-10_C07,Planta__BIM-10_C07,2026-08-11 15:31:37,26,0.492,Observación,False,4,1.1081081081081081,0.10265415406008337,Caracterización exploratoria
+Planta__BIM-10_C07,Planta__BIM-10_C07,2026-08-12 14:55:57,27,0.49,Observación,False,5,1.1036036036036037,0.09858082867244759,Caracterización exploratoria
+Planta__BIM-10_C07,Planta__BIM-10_C07,2026-08-13 15:20:13,28,0.488,Observación,False,6,1.099099099099099,0.09449084342092232,Caracterización exploratoria
+Planta__TIM 01_C11,Planta__TIM 01_C11,2026-08-06 15:59:15,0,0.481,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Planta__TIM 01_C11,Planta__TIM 01_C11,2026-08-07 18:01:00,1,0.48,Observación,False,1,0.9979209979209979,-0.002081166203824623,Insuficiente para caracterizar
+Planta__TIM 01_C11,Planta__TIM 01_C11,2026-08-10 20:11:00,5,0.541,Observación,False,5,1.1247401247401247,0.11755200874072035,Insuficiente para caracterizar
+Planta__TIM 01_C11,Planta__TIM 01_C11,2026-08-11 19:25:00,6,0.568,Observación,False,6,1.1808731808731807,0.16625414861539003,Insuficiente para caracterizar
+Planta__TIM 01_C11,Planta__TIM 01_C11,2026-08-12 17:02:45,6,0.586,Observación,False,6,1.2182952182952183,0.1974525194712514,Insuficiente para caracterizar
+Planta__TIM 02_C12,Planta__TIM 02_C12_S1,2026-08-17 15:25:11,3,0.522,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
+Planta__TIM 02_C12,Planta__TIM 02_C12_S1,2026-08-18 18:23:00,5,0.59,Observación,False,2,1.1302681992337165,0.1224549490171264,Insuficiente para caracterizar
+Planta__TIM 02_C12,Planta__TIM 02_C12_S1,2026-08-19 14:51:00,5,0.482,Observación,False,2,0.9233716475095785,-0.07972347383203851,Insuficiente para caracterizar
+Planta__TIM 02_C12,Planta__TIM 02_C12_S1,2026-08-20 16:43:00,6,0.515,Observación,False,3,0.9865900383141762,-0.013500687218902576,Insuficiente para caracterizar
+Planta__TIM 02_C12,Planta__TIM 02_C12_S2,2026-08-21 20:54:29,1,0.506,Observación,False,0,1.0,0.0,Insuficiente para caracterizar
